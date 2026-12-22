@@ -58,6 +58,8 @@ code { font-family: var(--mono); font-size: 0.9em; }
 .btn-secondary { background: var(--surface); color: var(--fg); border-color: var(--line); }
 .btn-secondary:hover { border-color: var(--muted); }
 .btn[aria-disabled="true"] { cursor: default; }
+/* Apple's original artwork: don't recolor or restyle. Needs 40px minimum height and a quarter of its height as clear space. */
+.store-badge img { height: 46px; width: auto; }
 
 /* Hero */
 .hero { padding-block: 72px 56px; }
@@ -133,3 +135,4 @@ h2 { font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 38px); line
 .site-footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
 .site-footer a { color: var(--muted); text-decoration: none; }
 .site-footer a:hover { color: var(--fg); }
+.site-footer .credits { flex-basis: 100%; margin: 0; font-size: 12px; }
